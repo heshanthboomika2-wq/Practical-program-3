@@ -1,0 +1,22 @@
+from collections import deque
+
+queue = deque()
+
+def add_patient(name):
+    queue.append(name)
+
+def serve_patient():
+    if queue:
+        print("Serving:", queue.popleft())
+    else:
+        print("No patients")
+
+def display():
+    print("Waiting:", list(queue))
+
+add_patient("Ram")
+add_patient("Priya")
+add_patient("Kumar")
+
+serve_patient()
+display()
